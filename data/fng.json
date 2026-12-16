@@ -1,28 +1,24 @@
 {
-  "updated_at": "2026-12-15T15:33:28.784617+00:00",
-  "score": 23,
+  "updated_at": "2026-12-16T09:33:39.646432+00:00",
+  "score": 22.1,
   "rating": "extreme fear",
   "previous_close": {
     "label": "Extreme Fear",
-    "value": 23.9
+    "value": 22.1
   },
   "previous_1_week": {
     "label": "Fear",
-    "value": 29.3
+    "value": 27.9
   },
   "previous_1_month": {
     "label": "Fear",
-    "value": 37.4
+    "value": 31.1
   },
   "previous_1_year": {
     "label": "Neutral",
-    "value": 49.3
+    "value": 46.4
   },
   "timeline": [
-    {
-      "date": "2026-03-04",
-      "value": 33.1
-    },
     {
       "date": "2026-03-05",
       "value": 31.6
@@ -813,11 +809,15 @@
     },
     {
       "date": "2026-12-15",
-      "value": 23.0
+      "value": 22.1
     },
     {
-      "date": "2026-12-15",
-      "value": 23
+      "date": "2026-12-16",
+      "value": 22.1
+    },
+    {
+      "date": "2026-12-16",
+      "value": 22.1
     }
   ],
   "source": {
