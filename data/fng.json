@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T09:33:39.646432+00:00",
-  "score": 22.1,
+  "updated_at": "2026-12-17T01:51:47.807645+00:00",
+  "score": 22.6,
   "rating": "extreme fear",
   "previous_close": {
     "label": "Extreme Fear",
@@ -809,15 +809,15 @@
     },
     {
       "date": "2026-12-15",
-      "value": 22.1
+      "value": 24.0
     },
     {
       "date": "2026-12-16",
-      "value": 22.1
+      "value": 22.6
     },
     {
       "date": "2026-12-16",
-      "value": 22.1
+      "value": 22.6
     }
   ],
   "source": {
